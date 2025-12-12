@@ -1,4 +1,5 @@
 import { useState } from "react";
+import "./Input.css";
 
 export const Input = ({ onSubmit }) => {
   const [input, setInput] = useState("");
@@ -14,14 +15,16 @@ export const Input = ({ onSubmit }) => {
   };
 
   return (
-    <div>
+    <div className="container">
       <input
         type="text"
         className="input"
         value={input}
         onChange={(e) => setInput(e.target.value)}
       />
-      <button onClick={handleSubmit}>Add</button>
+      <button className="button" onClick={handleSubmit}>
+        Add
+      </button>
     </div>
   );
 };
